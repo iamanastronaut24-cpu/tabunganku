@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TABUNGANKU v2.2 | Personal Savings</title>
+<title>TABUNGANKU v2.3 | Personal Savings</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#17232e"><link rel="icon" href="favicon.png" type="image/png">
 <style>
 :root{--ink:#17212b;--muted:#718096;--line:#e8edf1;--bg:#f4f6f8;--green:#239b69;--green2:#dff4e9;--card:#fff;--shadow:0 12px 35px #1c2b3a0b}
@@ -23,7 +23,7 @@ main{padding:34px clamp(20px,4vw,58px);max-width:1500px;width:100%;margin:auto}.
 @media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{display:none}main{padding:22px 16px 90px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.goals{grid-template-columns:1fr}.table-row{grid-template-columns:1.3fr 1fr 70px}.table-row>*:nth-child(3){display:none}.table-row.head>*:nth-child(3){display:none}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom));z-index:5}.mobile-nav button{background:none;color:#78838d;font-size:10px;display:grid;gap:3px;justify-items:center;min-width:58px;padding:5px 8px;border-radius:12px}.mobile-nav button.active{color:var(--green);font-weight:800}.mobile-nav b{font-size:18px}.top h1{font-size:23px}}
 @media(max-width:430px){.hero{padding:22px}.hero-actions{flex-wrap:wrap}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:18px}.toolbar{align-items:flex-start}.table-row{padding:13px 10px;gap:7px}.table-row.head{padding:11px 10px}}
 
-/* TABUNGANKU v2.2 visual refresh */
+/* TABUNGANKU v2.3 visual refresh */
 :root{--ink:#151a18;--muted:#7c8580;--line:#e8ece7;--bg:#f5f7f2;--green:#a8dc45;--green2:#edf7d9;--card:#fff;--shadow:0 16px 42px rgba(20,30,20,.055)}
 body{background:radial-gradient(ellipse at 85% -10%,#edf6dc 0,transparent 34%),var(--bg);color:var(--ink);letter-spacing:-.01em}
 .sidebar{background:#111715;color:#f8fbf4;border:0;padding:30px 18px;gap:34px}
@@ -94,6 +94,41 @@ main{padding-top:38px}
  .about-hero p{font-size:13px}
 }
 
+
+/* TABUNGANKU v2.3 UX refinement */
+.profile-line{display:flex;align-items:center;gap:9px;margin-top:12px}
+.profile-trigger{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px 6px 6px;border-radius:999px;font-size:12px;font-weight:700;box-shadow:var(--shadow)}
+.profile-photo{width:30px;height:30px;border-radius:50%;object-fit:cover;background:#eaf3df;display:grid;place-items:center;font-weight:800;color:#253322;overflow:hidden}
+.about-trigger{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:9px 13px;font-size:12px;font-weight:750}
+.balance-line{display:flex;align-items:center;gap:12px}
+.balance-toggle{background:#ffffff18;border:1px solid #ffffff30;color:#fff;border-radius:10px;width:38px;height:36px;display:grid;place-items:center;font-size:17px}
+.savings-card-list{display:grid;gap:12px}
+.savings-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.savings-card .card-meta{display:flex;align-items:center;gap:10px;min-width:0}
+.savings-card .card-name{font-weight:800;overflow-wrap:anywhere}
+.savings-card .card-balance{font-size:20px;font-weight:850;margin-top:15px}
+.savings-card .card-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap}
+.savings-card .card-actions button{background:transparent;color:var(--green);font-weight:750;padding:7px 0}
+.profile-modal-photo{width:76px;height:76px;border-radius:50%;object-fit:cover;background:#eaf3df;display:grid;place-items:center;font-size:26px;font-weight:800;margin:0 auto 10px}
+.theme-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.theme-option{padding:12px 6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;font-size:12px;font-weight:700}
+.theme-option.active{border-color:var(--green);box-shadow:0 0 0 2px #a8dc4538}
+body.dark{--ink:#edf2ec;--muted:#a3afa5;--line:#303b33;--bg:#111814;--green:#b7e66a;--green2:#27351f;--card:#1b241e;--shadow:0 14px 36px rgba(0,0,0,.22);background:radial-gradient(ellipse at 85% -10%,#28351d 0,transparent 34%),var(--bg);color:var(--ink)}
+body.dark .sidebar{background:#0b100d}
+body.dark .panel,body.dark .stat,body.dark .goal,body.dark .table,body.dark .savings-card,body.dark .profile-trigger,body.dark .about-trigger{background:var(--card);border-color:var(--line);color:var(--ink)}
+body.dark .table-row.head{background:#202a23}
+body.dark .chip{background:#1b241e;border-color:var(--line);color:#c1cbc2}
+body.dark .chip.active{background:#b7e66a;color:#182014}
+body.dark .mobile-nav{background:#18211b;border-color:var(--line)}
+body.dark .mobile-nav button{color:#aab6ac}
+body.dark .mobile-nav button.active{color:#b7e66a}
+body.dark .modal{background:#1b241e;color:var(--ink)}
+body.dark .field input,body.dark .field select{background:#111814;color:var(--ink);border-color:var(--line)}
+body.dark .btn.soft,body.dark .mini-action{background:#28352c;color:#dce9dc;border-color:#3b4a3e}
+body.dark .about-detail{background:var(--card);border-color:var(--line)}
+body.dark .about-detail b{color:var(--ink)}
+body.dark .about-detail small{color:var(--muted)}
+@media(max-width:850px){.profile-line{margin-top:10px}.top{align-items:flex-start}.top>div:last-child{justify-content:flex-end}}
 </style>
 </head>
 <body>
@@ -109,13 +144,13 @@ main{padding-top:38px}
   <div class="side-note"><b>Rencanakan hari ini.</b><br>Setiap rupiah yang disisihkan membawa kamu lebih dekat ke tujuan.</div>
 </aside>
 <main>
-  <header class="top"><div><div class="eyebrow" id="today"></div><h1 id="greeting">Halo, Dedi 👋</h1></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span id="cloudStatus" style="font-size:11px;color:#718096;background:#eef2f4;padding:8px 10px;border-radius:20px">● Lokal</span><button class="btn soft" style="font-size:12px;padding:9px 11px" onclick="exportBackup()">↓ Backup</button><button class="btn soft" style="font-size:12px;padding:9px 11px" onclick="document.getElementById('restoreFile').click()">↑ Pulihkan</button><input id="restoreFile" type="file" accept="application/json,.json" hidden onchange="importBackup(event)"><button class="avatar" type="button" aria-label="Tentang TABUNGANKU" title="Tentang TABUNGANKU" onclick='showPage("about")'>D</button></div></header>
+  <header class="top"><div><div class="eyebrow" id="today"></div><h1 id="greeting">Halo, Dedi 👋</h1><div class="profile-line"><button class="profile-trigger" type="button" onclick="openProfile()"><span class="profile-photo" id="headerProfilePhoto">D</span><span>Profil & pengaturan</span><span>→</span></button></div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end"><span id="cloudStatus" style="font-size:11px;color:#718096;background:#eef2f4;padding:8px 10px;border-radius:20px">● Lokal</span><button class="btn soft" style="font-size:12px;padding:9px 11px" onclick="exportBackup()">↓ Backup</button><button class="btn soft" style="font-size:12px;padding:9px 11px" onclick="document.getElementById('restoreFile').click()">↑ Pulihkan</button><input id="restoreFile" type="file" accept="application/json,.json" hidden onchange="importBackup(event)"><button class="about-trigger" type="button" onclick='showPage("about")'>About</button></div></header>
 
   <section class="page active" id="page-home">
     <div class="grid">
       <div class="hero">
         <div class="eyebrow">TOTAL SELURUH TABUNGAN</div>
-        <div class="balance" id="totalBalance">Rp0</div>
+        <div class="balance-line"><div class="balance" id="totalBalance">Rp0</div><button class="balance-toggle" id="balanceToggle" type="button" onclick="toggleBalanceVisibility()" aria-label="Sembunyikan saldo" title="Sembunyikan saldo">◉</button></div>
         <div class="growth" id="monthGrowth">↗ Mulai langkah menabungmu hari ini</div>
         <div class="hero-actions"><button class="btn primary" onclick="openTransaction('deposit')">＋ Setor dana</button><button class="btn ghost" onclick="openTransaction('withdraw')">− Tarik dana</button><button class="btn ghost" onclick="openTransaction('transfer')">⇄ Transfer</button></div>
       </div>
@@ -134,7 +169,7 @@ main{padding-top:38px}
   <section class="page" id="page-savings">
     <div class="toolbar"><div><div class="eyebrow">KELOLA TUJUAN FINANSIAL</div><h2>Tabungan saya</h2></div><button class="btn primary" onclick="openGoal()">＋ Buat tabungan</button></div>
     <div class="filters"><button class="chip active" data-filter="all">Semua</button><button class="chip" data-filter="short">Jangka pendek</button><button class="chip" data-filter="medium">Jangka menengah</button><button class="chip" data-filter="long">Jangka panjang</button><button class="chip" data-filter="archived">Diarsipkan</button></div>
-    <div class="table" id="savingsTable"></div>
+    <div class="savings-card-list" id="savingsTable"></div>
   </section>
 
   <section class="page" id="page-insight">
@@ -155,7 +190,7 @@ main{padding-top:38px}
         <span class="about-kicker">PERSONAL SAVINGS MANAGEMENT</span>
         <h2>Tentang TABUNGANKU</h2>
         <p>Ruang sederhana untuk merencanakan tujuan, membangun kebiasaan menabung, dan melihat setiap langkah finansial dengan lebih terarah.</p>
-        <span class="version-pill">VERSION 2.2</span>
+        <span class="version-pill">VERSION 2.3</span>
       </div>
       <div class="about-details">
         <div class="about-detail"><span class="about-detail-icon">◈</span><div><b>Kelola tujuan</b><small>Buat dan pantau berbagai tujuan tabungan dalam satu tempat.</small></div></div>
@@ -180,6 +215,21 @@ main{padding-top:38px}
 <div class="modal-back" id="modalBack" onclick="if(event.target===this)closeModal()"><div class="modal" id="modal"></div></div>
 <script>
 const fmt=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n)||0);
+const PRIVACY_KEY='tabunganku_hide_balance_v23', PROFILE_KEY='tabunganku_profile_v23', THEME_KEY='tabunganku_theme_v23';
+let hideBalance=localStorage.getItem(PRIVACY_KEY)==='1';
+let profile=JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}');
+let selectedTheme=localStorage.getItem(THEME_KEY)||'system';
+function money(n){return hideBalance?'••••••':fmt(n)}
+function toggleBalanceVisibility(){hideBalance=!hideBalance;localStorage.setItem(PRIVACY_KEY,hideBalance?'1':'0');render();const b=document.getElementById('balanceToggle');if(b){b.textContent=hideBalance?'◎':'◉';b.title=hideBalance?'Tampilkan saldo':'Sembunyikan saldo';b.setAttribute('aria-label',b.title)}}
+function applyTheme(mode){selectedTheme=mode;localStorage.setItem(THEME_KEY,mode);const dark=mode==='dark'||(mode==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.body.classList.toggle('dark',dark);document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#111814':'#17232e')}
+function updateProfileUI(){const name=profile.name||'Dedi';document.getElementById('greeting').textContent='Halo, '+name+' 👋';const photo=document.getElementById('headerProfilePhoto');if(profile.photo){photo.innerHTML='<img src="'+profile.photo+'" alt="Foto profil" style="width:100%;height:100%;object-fit:cover;border-radius:50%">'}else photo.textContent=(name[0]||'D').toUpperCase()}
+function openProfile(){const name=profile.name||'Dedi';const photo=profile.photo?'<img class="profile-modal-photo" src="'+profile.photo+'" alt="Foto profil">':'<div class="profile-modal-photo">'+safe(name[0]||'D')+'</div>';openModal(`<h2>Profil & pengaturan</h2><div style="text-align:center">${photo}<label class="btn soft" style="display:inline-block;cursor:pointer">Unggah foto<input id="profilePhotoInput" type="file" accept="image/*" hidden></label></div><form id="profileForm"><div class="field"><label>Nama pengguna</label><input name="name" maxlength="40" value="${safe(name)}" required></div><div class="field"><label>Tema aplikasi</label><div class="theme-options"><button type="button" class="theme-option ${selectedTheme==='light'?'active':''}" data-theme="light">☀ Light</button><button type="button" class="theme-option ${selectedTheme==='dark'?'active':''}" data-theme="dark">☾ Dark</button><button type="button" class="theme-option ${selectedTheme==='system'?'active':''}" data-theme="system">◐ Sistem</button></div></div><div class="field"><label>Privasi saldo</label><button type="button" class="btn soft" style="width:100%" onclick="toggleBalanceVisibility();openProfile()">${hideBalance?'◎ Tampilkan saldo':'◉ Sembunyikan saldo'}</button></div><div class="modal-actions"><button type="button" class="btn soft" onclick="closeModal()">Tutup</button><button class="btn primary">Simpan profil</button></div></form>`);
+document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>{applyTheme(b.dataset.theme);document.querySelectorAll('[data-theme]').forEach(x=>x.classList.toggle('active',x===b))});
+document.getElementById('profilePhotoInput').onchange=e=>{const f=e.target.files?.[0];if(!f)return;if(!f.type.startsWith('image/')){alert('Pilih file gambar.');return}if(f.size>2*1024*1024){alert('Ukuran foto maksimal 2 MB.');return}const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const canvas=document.createElement('canvas');const scale=Math.min(1,512/Math.max(img.width,img.height));canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);profile.photo=canvas.toDataURL('image/jpeg',0.78);try{localStorage.setItem(PROFILE_KEY,JSON.stringify(profile));updateProfileUI();openProfile()}catch(err){alert('Foto tidak dapat disimpan. Coba gambar yang lebih kecil.')}};img.src=reader.result};reader.readAsDataURL(f)};
+document.getElementById('profileForm').onsubmit=e=>{e.preventDefault();profile.name=new FormData(e.target).get('name').trim();localStorage.setItem(PROFILE_KEY,JSON.stringify(profile));updateProfileUI();closeModal()};
+}
+applyTheme(selectedTheme);if(window.matchMedia){window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if(selectedTheme==='system')applyTheme('system')})}
+
 const today=new Date();document.getElementById('today').textContent=today.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 // TABUNGANKU dimulai dari kondisi kosong. Pengguna membuat tujuan dan transaksi sendiri.
 let goals=JSON.parse(localStorage.getItem('tabunganku_goals')||'null')||[];
@@ -197,17 +247,17 @@ async function syncCloud(){if(syncing||!navigator.onLine)return;syncing=true;set
 window.addEventListener('online',syncCloud);window.addEventListener('offline',()=>setCloudStatus('Offline · antrean aktif','#b7791f'));
 function progress(g){return g.target?Math.min(100,Math.round(g.balance/g.target*100)):0}
 function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function goalCard(g){return `<article class="goal"><div class="goal-top"><div class="goal-icon" style="background:${g.color}">${g.icon}</div><span class="percent">${progress(g)}%</span></div><h3>${safe(g.name)}</h3><div class="sub">${fmt(g.balance)} dari ${fmt(g.target)}</div><div class="goal-amount"><span>${fmt(g.balance)}</span><span>${fmt(g.target)}</span></div><div class="bar"><i style="width:${progress(g)}%"></i></div><div style="display:flex;justify-content:space-between;margin-top:13px"><button class="link" onclick="openTransaction('deposit',${g.id})">＋ Setor</button><button class="link" onclick="openTransaction('withdraw',${g.id})">Detail / tarik →</button></div></article>`}
-function txRow(t){let g=goals.find(x=>x.id===t.goalId);let plus=t.type==='deposit';return `<div class="tx"><div class="txicon">${plus?'＋':t.type==='transfer'?'⇄':'−'}</div><div class="txmeta"><b>${safe(t.note|| (plus?'Setoran tabungan':'Penarikan dana'))}</b><small>${safe(g?.name||'Tabungan')} · ${new Date(t.date+'T00:00:00').toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}</small></div><div class="amount ${plus?'':'minus'}">${plus?'+':'−'}${fmt(t.amount)}</div></div>`}
+function goalCard(g){return `<article class="goal"><div class="goal-top"><div class="goal-icon" style="background:${g.color}">${g.icon}</div><span class="percent">${progress(g)}%</span></div><h3>${safe(g.name)}</h3><div class="sub">${money(g.balance)} dari ${money(g.target)}</div><div class="goal-amount"><span>${money(g.balance)}</span><span>${money(g.target)}</span></div><div class="bar"><i style="width:${progress(g)}%"></i></div><div style="display:flex;justify-content:space-between;margin-top:13px"><button class="link" onclick="openTransaction('deposit',${g.id})">＋ Setor</button><button class="link" onclick="openTransaction('withdraw',${g.id})">Detail / tarik →</button></div></article>`}
+function txRow(t){let g=goals.find(x=>x.id===t.goalId);let plus=t.type==='deposit';return `<div class="tx"><div class="txicon">${plus?'＋':t.type==='transfer'?'⇄':'−'}</div><div class="txmeta"><b>${safe(t.note|| (plus?'Setoran tabungan':'Penarikan dana'))}</b><small>${safe(g?.name||'Tabungan')} · ${new Date(t.date+'T00:00:00').toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}</small></div><div class="amount ${plus?'':'minus'}">${plus?'+':'−'}${money(t.amount)}</div></div>`}
 function render(){
 let total=goals.reduce((a,g)=>a+g.balance,0),target=goals.reduce((a,g)=>a+g.target,0),avg=goals.length?Math.round(goals.reduce((a,g)=>a+progress(g),0)/goals.length):0;
-document.getElementById('totalBalance').textContent=fmt(total);document.getElementById('targetTotal').textContent=fmt(target);document.getElementById('goalCount').textContent=goals.length;document.getElementById('avgProgress').textContent=avg+'%';document.getElementById('insightBalance').textContent=fmt(total);document.getElementById('txCount').textContent=txs.length;document.getElementById('completedCount').textContent=goals.filter(g=>g.balance>=g.target&&g.target>0).length;
+document.getElementById('totalBalance').textContent=money(total);document.getElementById('targetTotal').textContent=money(target);document.getElementById('goalCount').textContent=goals.length;document.getElementById('avgProgress').textContent=avg+'%';document.getElementById('insightBalance').textContent=money(total);document.getElementById('txCount').textContent=txs.length;document.getElementById('completedCount').textContent=goals.filter(g=>g.balance>=g.target&&g.target>0).length;
 let month= new Date().toISOString().slice(0,7),growth=txs.filter(t=>t.type==='deposit'&&t.date.startsWith(month)).reduce((a,t)=>a+t.amount,0);document.getElementById('monthGrowth').textContent=growth>0?'↗ '+fmt(growth)+' setoran tercatat bulan ini':'Belum ada setoran bulan ini';
 document.getElementById('homeGoals').innerHTML=goals.filter(g=>!g.archived).slice(0,4).map(goalCard).join('')||'<div class="empty">Belum ada tabungan. Buat tujuan pertamamu!</div>';
 document.getElementById('recentActivity').innerHTML=txs.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5).map(txRow).join('')||'<div class="empty">Belum ada aktivitas.</div>';
 let shown=goals.filter(g=>filter==='archived'?!!g.archived:!g.archived&&(filter==='all'||g.term===filter));
-document.getElementById('savingsTable').innerHTML=`<div class="table-row head"><div>Nama tabungan</div><div>Saldo / Target</div><div>Progres</div><div>Aksi</div></div>`+(shown.map(g=>`<div class="table-row"><div class="row-name"><div class="goal-icon" style="background:${g.color}">${g.icon}</div>${safe(g.name)}${g.archived?' <small style="color:#a16a34">· Arsip</small>':''}</div><div><b>${fmt(g.balance)}</b><div class="sub">dari ${fmt(g.target)}</div></div><div><b>${progress(g)}%</b><div class="bar" style="margin-top:6px"><i style="width:${progress(g)}%"></i></div></div><div>${g.archived?'':`<button class="link" onclick="openTransaction('deposit',${g.id})">Setor +</button>`}<div class="goal-actions"><button class="mini-action" onclick="editGoal(${g.id})">Edit</button><button class="mini-action" onclick="toggleArchive(${g.id})">${g.archived?'Pulihkan':'Arsipkan'}</button>${g.archived?'':`<button class="mini-action danger" onclick="deleteGoal(${g.id})">Hapus</button>`}</div></div></div>`).join('')||'<div class="empty">Tidak ada tabungan di kategori ini.</div>');
-document.getElementById('plansList').innerHTML=goals.filter(g=>!g.archived).map(g=>`<div class="tx"><div class="txicon">◷</div><div class="txmeta"><b>${safe(g.name)}</b><small>Target ${new Date(g.date+'T00:00:00').toLocaleDateString('id-ID',{month:'long',year:'numeric'})} · Rencana ${fmt(g.monthly)}/bulan</small><div class="bar" style="margin-top:8px"><i style="width:${progress(g)}%"></i></div></div><b class="percent">${progress(g)}%</b></div>`).join('')||'<div class="empty">Belum ada rencana.</div>';
+document.getElementById('savingsTable').innerHTML=shown.map(g=>`<article class="savings-card"><div class="card-meta"><div class="goal-icon" style="background:${g.color}">${g.icon}</div><div style="flex:1;min-width:0"><div class="card-name">${safe(g.name)}${g.archived?' <small style="color:#a16a34">· Arsip</small>':''}</div><div class="sub">${g.term==='short'?'Jangka pendek':g.term==='medium'?'Jangka menengah':'Jangka panjang'}</div></div><span class="percent">${progress(g)}%</span></div><div class="card-balance">${money(g.balance)}</div><div class="sub">dari target ${money(g.target)}</div><div class="bar" style="margin-top:12px"><i style="width:${progress(g)}%"></i></div><div class="card-actions">${g.archived?'<span class="sub">Tabungan diarsipkan</span>':`<button onclick="openTransaction('deposit',${g.id})">＋ Setor</button>`}<button onclick="editGoal(${g.id})">Edit</button><button onclick="toggleArchive(${g.id})">${g.archived?'Pulihkan':'Arsipkan'}</button>${g.archived?'':`<button class="mini-action danger" onclick="deleteGoal(${g.id})">Hapus</button>`}</div></article>`).join('')||'<div class="empty">Tidak ada tabungan di kategori ini.</div>';
+document.getElementById('plansList').innerHTML=goals.filter(g=>!g.archived).map(g=>`<div class="tx"><div class="txicon">◷</div><div class="txmeta"><b>${safe(g.name)}</b><small>Target ${new Date(g.date+'T00:00:00').toLocaleDateString('id-ID',{month:'long',year:'numeric'})} · Rencana ${money(g.monthly)}/bulan</small><div class="bar" style="margin-top:8px"><i style="width:${progress(g)}%"></i></div></div><b class="percent">${progress(g)}%</b></div>`).join('')||'<div class="empty">Belum ada rencana.</div>';
 document.getElementById('composition').innerHTML=goals.filter(g=>!g.archived).map(g=>`<div style="margin:12px 0"><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px"><span>${g.icon} ${safe(g.name)}</span><b>${fmt(g.balance)}</b></div><div class="bar"><i style="width:${total?g.balance/total*100:0}%"></i></div></div>`).join('');
 document.getElementById('progressBars').innerHTML=goals.filter(g=>!g.archived).map(g=>`<div style="height:${Math.max(8,progress(g))}%;"><span>${safe(g.name.split(' ')[0])}</span></div>`).join('');
 }
@@ -242,7 +292,7 @@ let title=type==='deposit'?'Setor tabungan':type==='withdraw'?'Tarik dana':'Tran
 let opts=goals.map(g=>`<option value="${g.id}" ${g.id===preselect?'selected':''}>${safe(g.name)} · ${fmt(g.balance)}</option>`).join('');
 openModal(`<h2>${title}</h2><form id="txForm"><div class="field"><label>${type==='transfer'?'Dari tabungan':'Pilih tabungan'}</label><select name="goalId" required>${opts}</select></div>${type==='transfer'?`<div class="field"><label>Ke tabungan</label><select name="toId" required>${goals.map(g=>`<option value="${g.id}">${safe(g.name)}</option>`).join('')}</select></div>`:''}<div class="field"><label>Nominal (Rp)</label><input name="amount" type="number" min="1" required placeholder="500000"></div><div class="field"><label>Tanggal</label><input name="date" type="date" value="${new Date().toISOString().slice(0,10)}" required></div><div class="field"><label>Catatan</label><input name="note" placeholder="${type==='deposit'?'Setoran rutin':'Keterangan transaksi'}"></div><div class="modal-actions"><button type="button" class="btn soft" onclick="closeModal()">Batal</button><button class="btn primary">Simpan transaksi</button></div></form>`);
 document.getElementById('txForm').onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target)),g=goals.find(x=>x.id===+d.goalId),amt=+d.amount;if(type==='withdraw'&&amt>g.balance){alert('Saldo tabungan tidak mencukupi.');return}if(type==='transfer'){let to=goals.find(x=>x.id===+d.toId);if(to.id===g.id){alert('Pilih tabungan tujuan yang berbeda.');return}if(amt>g.balance){alert('Saldo tabungan tidak mencukupi.');return}g.balance-=amt;to.balance+=amt;txs.unshift({id:Date.now(),goalId:g.id,type:'withdraw',amount:amt,date:d.date,note:'Transfer ke '+to.name},{id:Date.now()+1,goalId:to.id,type:'deposit',amount:amt,date:d.date,note:'Transfer dari '+g.name})}else{g.balance+=type==='deposit'?amt:-amt;txs.unshift({id:Date.now(),goalId:g.id,type,amount:amt,date:d.date,note:d.note|| (type==='deposit'?'Setoran tabungan':'Penarikan dana')})}save();closeModal();render()}}
-render();
+render();updateProfileUI();
 window.addEventListener('load',()=>{if(navigator.onLine)syncCloud();else setCloudStatus('Offline · antrean aktif','#b7791f');});
 function exportBackup(){
   const payload={app:'Tabunganku',version:1,exportedAt:new Date().toISOString(),goals,transactions:txs};
